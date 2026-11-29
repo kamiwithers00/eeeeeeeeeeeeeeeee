@@ -1,0 +1,12 @@
+{
+  "key.category.hudopacity.main": "HUD Opacity",
+  "key.hudopacity.open": "Open HUD Opacity menu",
+  "hudopacity.screen.title": "HUD Opacity",
+  "hudopacity.slider": "HUD Opacity: %s%%",
+  "hudopacity.reset": "Reset",
+  "hudopacity.done": "Done",
+  "hudopacity.status.ok": "Render hooks active",
+  "hudopacity.status.slider_hint": "Move the slider to test the render hooks",
+  "hudopacity.status.no_hud": "HUD hook not active (see latest.log)",
+  "hudopacity.status.no_color": "Color hooks not firing, HUD will not fade (see latest.log)"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "hudopacity",
+  "version": "${version}",
+  "name": "HUD Opacity",
+  "description": "Change the opacity of the in-game HUD with a slider menu opened by a keybind. Client-side only.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.hudopacity.HudOpacityClient"]
+  },
+  "mixins": ["hudopacity.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "sodium": "*",
+    "raised": "*"
+  }
+}
